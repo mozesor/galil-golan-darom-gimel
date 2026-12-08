@@ -327,9 +327,8 @@ html,body{overflow-x:clip}
 .rounds::-webkit-scrollbar{display:none}
 .rounds button{flex:none;height:44px;padding:0 14px;border:2px solid var(--line-strong);font-weight:600;font-size:14px;color:var(--muted);scroll-snap-align:center;background:var(--surface)}
 .rounds button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.rounds button.soon{position:sticky;inset-inline-start:0;z-index:1;box-shadow:28px 0 0 var(--bg),-6px 0 0 var(--bg)}
 .dayH{font-weight:700;font-size:15px;color:var(--muted);margin:18px 0 8px}
-.dayH:first-child{margin-top:4px}
+.dayH:first-child{margin-top:0}
 
 /* ---------- table ---------- */
 .tbl{width:100%;border-collapse:collapse;font-size:15px}
@@ -681,6 +680,14 @@ if(/Android/.test(navigator.userAgent)) $("#subscribe").target="_blank";
 
 /* ---------- home ---------- */
 let cdTimer=null;
+/* home, at the bottom: the other teams' coming league games (ours are already above), in date order whatever the round */
+const SOON_DAYS=7;
+function soonHtml(){
+  const now=Date.now(),end=now+SOON_DAYS*86400000,today=todayIso(),tom=isoOf(new Date(now+86400000)); let last="";
+  return DATA.games.filter(g=>!mine(g)&&!played(g)&&expiresAt(g)>now&&gameTime(g).date.getTime()<end).sort((a,b)=>a.date.localeCompare(b.date)).map(g=>{ const t=gameTime(g); let h="";
+    if(t.iso!==last){ last=t.iso; h=`<div class="dayH">${t.iso===today?"היום, ":t.iso===tom?"מחר, ":""}${esc(heDate(t.date,{weekday:"long",day:"numeric",month:"numeric"}))}</div>`; }
+    return h+ticket(g,4,null); }).join("");
+}
 function renderHome(){
   const my=myGames(), next=NEXT, last=[...my].reverse().find(played);
   const tbl=computeTable(), meRow=tbl.find(r=>r.id===ME.id);
@@ -732,7 +739,10 @@ function renderHome(){
     <div class="formRow rise" style="--i:4"><span>כושר אחרון</span>${formStrip(formOf(ME.id))}</div>${CUP.length?`<button class="formRow cupRow rise" style="--i:4;width:100%" data-cup="1"><span>${esc(cupShortName())}</span><span class="cupSt">${esc(cupStatus())}</span></button>`:""}</div>`;
   const upcoming=my.filter(g=>!played(g)&&g!==next&&expiresAt(g)>Date.now()).slice(0,3);
   if(upcoming.length) html+=`<div class="pad"><h2 class="h2 rise" style="--i:4">בהמשך</h2><div class="list">${upcoming.map(g=>ticket(g,4)).join("")}</div></div>`;
-  html+=`<div class="pad" id="pushSlot"></div><div class="pad" id="installSlot"></div>`+tickerHtml();
+  html+=`<div class="pad" id="pushSlot"></div><div class="pad" id="installSlot"></div>`;
+  const soon=soonHtml();
+  if(soon) html+=`<div class="pad"><h2 class="h2 rise" style="--i:4">השבוע בליגה<small>משחקי שאר הקבוצות</small></h2><div class="list">${soon}</div></div>`;
+  html+=tickerHtml();
   $("#homeBody").innerHTML=html;
   fitAll($("#homeBody")); renderInstall(); renderPush(); renderWeather(next); startCountdown(next); armTicker(); armReveal();
 }
@@ -949,16 +959,6 @@ function ticket(g,i=0,focus=ME.id){
     <div class="mid">${ln(g.home,g.home.goals,g.away.goals)}${ln(g.away,g.away.goals,g.home.goals)}${isMine?`<div class="m">${g.cup?`<span class="tag cup">גביע</span>`:""}<span class="tag ${me}">${me==="home"?"בית":"חוץ"}</span>${v.venue?`<span class="iso">${esc(v.venue)}</span>`:""}</div>`:""}</div>
     <div class="stub">${stub}</div></button>`;
 }
-/* "הקרובים" (round 0 on the league strip): every team's coming games in date order, whatever round they belong to */
-const SOON_DAYS=14;
-function soonGames(){ const now=Date.now(),end=now+SOON_DAYS*86400000; return DATA.games.filter(g=>!played(g)&&expiresAt(g)>now&&gameTime(g).date.getTime()<end).sort((a,b)=>a.date.localeCompare(b.date)); }
-function leagueRounds(){ const r=[...new Set(DATA.games.map(g=>g.round))].sort((a,b)=>a-b); return soonGames().length?[0,...r]:r; }
-function soonHtml(){
-  const today=todayIso(),tom=isoOf(new Date(Date.now()+86400000)); let last="",i=0;
-  return soonGames().map(g=>{ const t=gameTime(g); let h="";
-    if(t.iso!==last){ last=t.iso; const d=heDate(t.date,{weekday:"long",day:"numeric",month:"numeric"}); h=`<div class="dayH">${t.iso===today?"היום, ":t.iso===tom?"מחר, ":""}${esc(d)}</div>`; }
-    return h+ticket(g,i++,null); }).join("");
-}
 function renderGames(first){
   const body=$("#gamesBody"),bar=$("#roundsBar");
   if(state.gamesMode===2){ bar.hidden=true; body.innerHTML=cupHtml(); return; }
@@ -967,12 +967,11 @@ function renderGames(first){
     body.innerHTML=my.length?my.map((g,i)=>ticket(g,i)).join(""):`<div class="empty"><b>אין משחקים</b>הלוח טרם פורסם.</div>`;
     if(first){ const nx=body.querySelector(".tk.next"); if(nx) nx.scrollIntoView({block:"center",behavior:"instant"}); }
   } else {
-    bar.hidden=false; const rounds=leagueRounds();
+    bar.hidden=false; const rounds=[...new Set(DATA.games.map(g=>g.round))].sort((a,b)=>a-b);
     if(state.round===null){ const nl=myGames().find(g=>!g.cup&&!played(g)&&expiresAt(g)>Date.now()); state.round=nl?nl.round:(NEXT&&!NEXT.cup?NEXT.round:(lastPlayedRound()||rounds[0])); }
-    if(!rounds.includes(state.round)) state.round=rounds.find(r=>r>0)??rounds[0];
-    bar.innerHTML=rounds.map(r=>`<button ${r===0?'class="soon" ':""}aria-selected="${r===state.round}" data-round="${r}">${r===0?"הקרובים":"מחזור "+r}</button>`).join("");
+    bar.innerHTML=rounds.map(r=>`<button aria-selected="${r===state.round}" data-round="${r}">מחזור ${r}</button>`).join("");
     const sel=bar.querySelector('[aria-selected="true"]'); if(sel) sel.scrollIntoView({inline:"center",block:"nearest",behavior:"instant"});
-    body.innerHTML=state.round===0?soonHtml():DATA.games.filter(g=>g.round===state.round).sort((a,b)=>a.date.localeCompare(b.date)).map((g,i)=>ticket(g,i,null)).join("");
+    body.innerHTML=DATA.games.filter(g=>g.round===state.round).sort((a,b)=>a.date.localeCompare(b.date)).map((g,i)=>ticket(g,i,null)).join("");
   }
 }
 
@@ -982,7 +981,7 @@ function renderGames(first){
   const body=$("#gamesBody"); let x0=0,y0=0,t0=0,on=false,lock=0,dx=0,el=null,can=[false,false];
   const W=()=>body.clientWidth||innerWidth||360;
   const pane=()=>state.gamesMode===2?$("#gamesBody .cgList"):body;
-  const info=()=>{ const cup=state.gamesMode===2,rounds=cup?[...new Set(CUPALL.map(g=>g.round))].sort((a,b)=>a-b):leagueRounds(); return {cup,rounds,i:rounds.indexOf(cup?state.cupRound:state.round)}; };
+  const info=()=>{ const cup=state.gamesMode===2,rounds=[...new Set((cup?CUPALL:DATA.games).map(g=>g.round))].sort((a,b)=>a-b); return {cup,rounds,i:rounds.indexOf(cup?state.cupRound:state.round)}; };
   const set=(n,x,o,tr)=>{ n.style.transition=tr||"none"; n.style.transform=x?`translateX(${x}px)`:""; n.style.opacity=o===1?"":String(o); };
   const ease="transform .26s cubic-bezier(.2,.8,.2,1),opacity .26s";
   const tidy=n=>setTimeout(()=>{ if(n.isConnected&&!on){ n.style.transition=""; n.style.willChange=""; } },320);

@@ -739,10 +739,9 @@ function renderHome(){
     <div class="formRow rise" style="--i:4"><span>כושר אחרון</span>${formStrip(formOf(ME.id))}</div>${CUP.length?`<button class="formRow cupRow rise" style="--i:4;width:100%" data-cup="1"><span>${esc(cupShortName())}</span><span class="cupSt">${esc(cupStatus())}</span></button>`:""}</div>`;
   const upcoming=my.filter(g=>!played(g)&&g!==next&&expiresAt(g)>Date.now()).slice(0,3);
   if(upcoming.length) html+=`<div class="pad"><h2 class="h2 rise" style="--i:4">בהמשך</h2><div class="list">${upcoming.map(g=>ticket(g,4)).join("")}</div></div>`;
-  html+=`<div class="pad" id="pushSlot"></div><div class="pad" id="installSlot"></div>`;
   const soon=soonHtml();
   if(soon) html+=`<div class="pad"><h2 class="h2 rise" style="--i:4">השבוע בליגה<small>משחקי שאר הקבוצות</small></h2><div class="list">${soon}</div></div>`;
-  html+=tickerHtml();
+  html+=`<div class="pad" id="pushSlot"></div><div class="pad" id="installSlot"></div>`+tickerHtml();
   $("#homeBody").innerHTML=html;
   fitAll($("#homeBody")); renderInstall(); renderPush(); renderWeather(next); startCountdown(next); armTicker(); armReveal();
 }

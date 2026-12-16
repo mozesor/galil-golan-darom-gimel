@@ -144,4 +144,144 @@ DTEND;VALUE=DATE:20270221
 DESCRIPTION:מחזור 15\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
+BEGIN:VEVENT
+UID:6b21312b89156e447b1e2ad3@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד נוה יוסף 2 (חוץ) | 
+ מועד משוער
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+DESCRIPTION:מחזור 16\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312b89156e447b1e2ad8@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד הפועל עמק הירדן 
+ (בית) | מועד משוער
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+DESCRIPTION:מחזור 17\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312b89156e447b1e2ae2@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד צעירי חיפה (חוץ) 
+ | מועד משוער
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+DESCRIPTION:מחזור 18\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312b89156e447b1e2aec@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד רשת מתנסים טבעו
+ ן (חוץ) | מועד משוער
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+DESCRIPTION:מחזור 19\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312b89156e447b1e2af1@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד חיפה רובי שפירא 
+ 2 (חוץ) | מועד משוער
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+DESCRIPTION:מחזור 20\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312c89156e447b1e2afa@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד מטה אשר 2 (בית) | מ
+ ועד משוער
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+DESCRIPTION:מחזור 21\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312c89156e447b1e2b0a@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד מכבי ס.מעלות תרש
+ יחא 2 (בית) | מועד משוער
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+DESCRIPTION:מחזור 23\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312c89156e447b1e2b10@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד מכבי עירוני ק. א
+ תא 2 (חוץ) | מועד משוער
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+DESCRIPTION:מחזור 24\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312c89156e447b1e2b1b@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד מכבי נווה שאנן א
+ לדד (בית) | מועד משוער
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+DESCRIPTION:מחזור 25\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312d89156e447b1e2b1f@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד ביתר חיפה (חוץ) | 
+ מועד משוער
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+DESCRIPTION:מחזור 26\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312d89156e447b1e2b2c@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד שפרעם (בית) | מוע
+ ד משוער
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+DESCRIPTION:מחזור 27\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312d89156e447b1e2b2e@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד כבביר (חוץ) | מוע
+ ד משוער
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+DESCRIPTION:מחזור 28\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312d89156e447b1e2b3c@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד צופי חיפה (חוץ) | 
+ מועד משוער
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+DESCRIPTION:מחזור 29\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21312d89156e447b1e2b3f@galil-golan-darom-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן דרום נגד הפועל ע. כרמיאל 2
+  (בית) | מועד משוער
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+DESCRIPTION:מחזור 30\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
 END:VCALENDAR

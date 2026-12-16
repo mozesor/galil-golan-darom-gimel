@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-16T14:13:46.462Z",
+  "fetchedAt": "2026-12-16T22:20:26.595Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -708,18 +708,18 @@
       "id": "6acc33789878872a963a1698",
       "date": "2026-12-16T12:40:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef9a",
         "pid": 4265,
         "name": "מ.כ. צופי חיפה",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "id": "68d612211b7b720e58adeeb1",
         "pid": 5871,
         "name": "מ.ס. רשת מתנסים טבעון צו פיוס",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -3893,6 +3893,19 @@
     },
     {
       "rank": 2,
+      "id": "68d612211b7b720e58adeeb1",
+      "name": "מ.ס. רשת מתנסים טבעון צו פיוס",
+      "games": 5,
+      "wins": 4,
+      "draws": 1,
+      "losses": 0,
+      "gf": 17,
+      "ga": 9,
+      "gd": 8,
+      "points": 13
+    },
+    {
+      "rank": 3,
       "id": "68d612211b7b720e58adeeda",
       "name": "הפועל עמק הירדן",
       "games": 5,
@@ -3905,7 +3918,7 @@
       "points": 12
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "68d612211b7b720e58adeeb3",
       "name": "מ.כ. נוה יוסף 2",
       "games": 5,
@@ -3915,19 +3928,6 @@
       "gf": 17,
       "ga": 6,
       "gd": 11,
-      "points": 10
-    },
-    {
-      "rank": 4,
-      "id": "68d612211b7b720e58adeeb1",
-      "name": "מ.ס. רשת מתנסים טבעון צו פיוס",
-      "games": 4,
-      "wins": 3,
-      "draws": 1,
-      "losses": 0,
-      "gf": 14,
-      "ga": 9,
-      "gd": 5,
       "points": 10
     },
     {
@@ -3947,13 +3947,13 @@
       "rank": 6,
       "id": "68d612211b7b720e58adef9a",
       "name": "מ.כ. צופי חיפה",
-      "games": 4,
+      "games": 5,
       "wins": 2,
       "draws": 1,
-      "losses": 1,
+      "losses": 2,
       "gf": 11,
-      "ga": 8,
-      "gd": 3,
+      "ga": 11,
+      "gd": 0,
       "points": 7
     },
     {

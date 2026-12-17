@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-17T16:29:43.072Z",
+  "fetchedAt": "2026-12-17T20:46:09.751Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -726,18 +726,18 @@
       "id": "6acc33789878872a963a169a",
       "date": "2026-12-16T15:00:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeee1",
         "pid": 7464,
         "name": "הפועל ע. כרמיאל 2 צו פיוס",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68e7921aa180068a8c338a5e",
         "pid": 3483,
         "name": "מ.ס. צעירי חיפה",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -3960,13 +3960,13 @@
       "rank": 7,
       "id": "68e7921aa180068a8c338a5e",
       "name": "מ.ס. צעירי חיפה",
-      "games": 4,
+      "games": 5,
       "wins": 2,
       "draws": 1,
-      "losses": 1,
-      "gf": 8,
-      "ga": 11,
-      "gd": -3,
+      "losses": 2,
+      "gf": 9,
+      "ga": 13,
+      "gd": -4,
       "points": 7
     },
     {
@@ -3997,6 +3997,19 @@
     },
     {
       "rank": 10,
+      "id": "68d612211b7b720e58adeee1",
+      "name": "הפועל ע. כרמיאל 2 צו פיוס",
+      "games": 5,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "gf": 13,
+      "ga": 19,
+      "gd": -6,
+      "points": 6
+    },
+    {
+      "rank": 11,
       "id": "68d612211b7b720e58adeede",
       "name": "ביתר חיפה",
       "games": 5,
@@ -4009,7 +4022,7 @@
       "points": 4
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "68d612211b7b720e58adef8f",
       "name": "מ.ס. שפרעם",
       "games": 5,
@@ -4020,19 +4033,6 @@
       "ga": 17,
       "gd": -2,
       "points": 4
-    },
-    {
-      "rank": 12,
-      "id": "68d612211b7b720e58adeee1",
-      "name": "הפועל ע. כרמיאל 2 צו פיוס",
-      "games": 4,
-      "wins": 1,
-      "draws": 0,
-      "losses": 3,
-      "gf": 11,
-      "ga": 18,
-      "gd": -7,
-      "points": 3
     },
     {
       "rank": 13,

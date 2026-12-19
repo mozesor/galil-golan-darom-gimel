@@ -1,10 +1,10 @@
 {
   "rankChange": {
-    "from": 4,
-    "to": 5,
+    "from": 5,
+    "to": 6,
     "points": 7,
-    "round": 6,
-    "at": "2026-12-11T04:45:11.223Z"
+    "round": 7,
+    "at": "2026-12-19T17:40:09.740Z"
   },
   "me": {
     "id": "68d612211b7b720e58adef2e",
@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-18T05:53:16.010Z",
+  "fetchedAt": "2026-12-19T17:40:09.740Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -744,36 +744,36 @@
       "id": "6acc33789878872a963a16ad",
       "date": "2026-12-19T12:30:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeede",
         "pid": 5659,
         "name": "ביתר חיפה",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68e41d4a1db3a1ff6a0c0fa9",
         "pid": 1620,
         "name": "מכבי עירוני ק. אתא 2",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": "6acc33789878872a963a16b3",
       "date": "2026-12-19T13:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef9a",
         "pid": 4265,
         "name": "מ.כ. צופי חיפה",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68d612211b7b720e58adeec0",
         "pid": 7336,
         "name": "ה.מטה אשר 2",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -3882,13 +3882,13 @@
       "rank": 1,
       "id": "68d612211b7b720e58adeec0",
       "name": "ה.מטה אשר 2",
-      "games": 6,
+      "games": 7,
       "wins": 5,
       "draws": 0,
-      "losses": 1,
-      "gf": 18,
-      "ga": 11,
-      "gd": 7,
+      "losses": 2,
+      "gf": 19,
+      "ga": 13,
+      "gd": 6,
       "points": 15
     },
     {
@@ -3932,6 +3932,19 @@
     },
     {
       "rank": 5,
+      "id": "68d612211b7b720e58adef9a",
+      "name": "מ.כ. צופי חיפה",
+      "games": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "gf": 13,
+      "ga": 12,
+      "gd": 1,
+      "points": 10
+    },
+    {
+      "rank": 6,
       "id": "68d612211b7b720e58adef2e",
       "name": "מ.כ. גליל גולן דרום צו פיוס",
       "games": 6,
@@ -3944,20 +3957,20 @@
       "points": 7
     },
     {
-      "rank": 6,
-      "id": "68d612211b7b720e58adef9a",
-      "name": "מ.כ. צופי חיפה",
-      "games": 5,
+      "rank": 7,
+      "id": "68d612211b7b720e58adeede",
+      "name": "ביתר חיפה",
+      "games": 6,
       "wins": 2,
       "draws": 1,
-      "losses": 2,
-      "gf": 11,
-      "ga": 11,
+      "losses": 3,
+      "gf": 18,
+      "ga": 18,
       "gd": 0,
       "points": 7
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "68e7921aa180068a8c338a5e",
       "name": "מ.ס. צעירי חיפה",
       "games": 5,
@@ -3970,20 +3983,20 @@
       "points": 7
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "68e41d4a1db3a1ff6a0c0fa9",
       "name": "מכבי עירוני ק. אתא 2",
-      "games": 3,
+      "games": 4,
       "wins": 2,
       "draws": 0,
-      "losses": 1,
-      "gf": 16,
-      "ga": 6,
-      "gd": 10,
+      "losses": 2,
+      "gf": 17,
+      "ga": 9,
+      "gd": 8,
       "points": 6
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "68e7921aa180068a8c338a5d",
       "name": "מכבי נווה שאנן אלדד צו פיוס",
       "games": 3,
@@ -3996,7 +4009,7 @@
       "points": 6
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "68d612211b7b720e58adeee1",
       "name": "הפועל ע. כרמיאל 2 צו פיוס",
       "games": 5,
@@ -4007,19 +4020,6 @@
       "ga": 19,
       "gd": -6,
       "points": 6
-    },
-    {
-      "rank": 11,
-      "id": "68d612211b7b720e58adeede",
-      "name": "ביתר חיפה",
-      "games": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "gf": 15,
-      "ga": 17,
-      "gd": -2,
-      "points": 4
     },
     {
       "rank": 12,

@@ -11,10 +11,14 @@ BEGIN:VEVENT
 UID:6acc33789878872a963a16c2@galil-golan-darom-gimel
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן דרום נגד מכבי ס.מעלות תרש
- יחא 2 (חוץ) | מועד משוער
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-DESCRIPTION:מחזור 8\nמועד משוער: השעה טרם פורסמה
-  והיום עוד יכול לזוז. היומן יתעדכן לבד
+ יחא 2 (חוץ)
+DTSTART:20261225T101500Z
+DTEND:20261225T114500Z
+DESCRIPTION:מחזור 8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

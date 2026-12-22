@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-22T16:40:40.210Z",
+  "fetchedAt": "2026-12-22T21:54:42.107Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -852,18 +852,18 @@
       "id": "6acc33789878872a963a16a0",
       "date": "2026-12-22T14:00:00.000Z",
       "round": 6,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeeb1",
         "pid": 5871,
         "name": "מ.ס. רשת מתנסים טבעון צו פיוס",
-        "goals": null
+        "goals": 6
       },
       "away": {
         "id": "68d612211b7b720e58adeee1",
         "pid": 7464,
         "name": "הפועל ע. כרמיאל 2 צו פיוס",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -3880,6 +3880,19 @@
   "standings": [
     {
       "rank": 1,
+      "id": "68d612211b7b720e58adeeb1",
+      "name": "מ.ס. רשת מתנסים טבעון צו פיוס",
+      "games": 6,
+      "wins": 5,
+      "draws": 1,
+      "losses": 0,
+      "gf": 23,
+      "ga": 9,
+      "gd": 14,
+      "points": 16
+    },
+    {
+      "rank": 2,
       "id": "68d612211b7b720e58adeeda",
       "name": "הפועל עמק הירדן",
       "games": 6,
@@ -3892,7 +3905,7 @@
       "points": 15
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "68d612211b7b720e58adeec0",
       "name": "ה.מטה אשר 2",
       "games": 7,
@@ -3903,19 +3916,6 @@
       "ga": 13,
       "gd": 6,
       "points": 15
-    },
-    {
-      "rank": 3,
-      "id": "68d612211b7b720e58adeeb1",
-      "name": "מ.ס. רשת מתנסים טבעון צו פיוס",
-      "games": 5,
-      "wins": 4,
-      "draws": 1,
-      "losses": 0,
-      "gf": 17,
-      "ga": 9,
-      "gd": 8,
-      "points": 13
     },
     {
       "rank": 4,
@@ -4012,13 +4012,13 @@
       "rank": 11,
       "id": "68d612211b7b720e58adeee1",
       "name": "הפועל ע. כרמיאל 2 צו פיוס",
-      "games": 5,
+      "games": 6,
       "wins": 2,
       "draws": 0,
-      "losses": 3,
+      "losses": 4,
       "gf": 13,
-      "ga": 19,
-      "gd": -6,
+      "ga": 25,
+      "gd": -12,
       "points": 6
     },
     {

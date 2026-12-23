@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-23T09:04:53.644Z",
+  "fetchedAt": "2026-12-23T21:34:10.813Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -780,18 +780,18 @@
       "id": "6acc33789878872a963a16b5",
       "date": "2026-12-19T17:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeee1",
         "pid": 7464,
         "name": "הפועל ע. כרמיאל 2 צו פיוס",
-        "goals": null
+        "goals": 0
       },
       "away": {
         "id": "68d612211b7b720e58adef95",
         "pid": 7191,
         "name": "מ.ס. חיפה רובי שפירא 2",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -4012,14 +4012,14 @@
       "rank": 11,
       "id": "68d612211b7b720e58adeee1",
       "name": "הפועל ע. כרמיאל 2 צו פיוס",
-      "games": 6,
+      "games": 7,
       "wins": 2,
-      "draws": 0,
+      "draws": 1,
       "losses": 4,
       "gf": 13,
       "ga": 25,
       "gd": -12,
-      "points": 6
+      "points": 7
     },
     {
       "rank": 12,
@@ -4051,14 +4051,14 @@
       "rank": 14,
       "id": "68d612211b7b720e58adef95",
       "name": "מ.ס. חיפה רובי שפירא 2",
-      "games": 5,
+      "games": 6,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 4,
       "gf": 12,
       "ga": 23,
       "gd": -11,
-      "points": 1
+      "points": 2
     },
     {
       "rank": 15,

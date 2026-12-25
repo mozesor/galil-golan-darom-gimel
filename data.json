@@ -1,10 +1,10 @@
 {
   "rankChange": {
-    "from": 6,
-    "to": 8,
+    "from": 8,
+    "to": 9,
     "points": 7,
-    "round": 7,
-    "at": "2026-12-21T19:56:47.199Z"
+    "round": 8,
+    "at": "2026-12-25T16:30:29.223Z"
   },
   "me": {
     "id": "68d612211b7b720e58adef2e",
@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-25T08:56:22.521Z",
+  "fetchedAt": "2026-12-25T16:30:29.223Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -893,18 +893,18 @@
       "id": "6acc33789878872a963a16c5",
       "date": "2026-12-25T11:30:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68e7921aa180068a8c338a5d",
         "pid": 1682,
         "name": "מכבי נווה שאנן אלדד צו פיוס",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68d612211b7b720e58adeede",
         "pid": 5659,
         "name": "ביתר חיפה",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -3932,6 +3932,19 @@
     },
     {
       "rank": 5,
+      "id": "68d612211b7b720e58adeede",
+      "name": "ביתר חיפה",
+      "games": 7,
+      "wins": 3,
+      "draws": 1,
+      "losses": 3,
+      "gf": 21,
+      "ga": 20,
+      "gd": 1,
+      "points": 10
+    },
+    {
+      "rank": 6,
       "id": "68d612211b7b720e58adef9a",
       "name": "מ.כ. צופי חיפה",
       "games": 6,
@@ -3944,20 +3957,20 @@
       "points": 10
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "68e7921aa180068a8c338a5d",
       "name": "מכבי נווה שאנן אלדד צו פיוס",
-      "games": 4,
+      "games": 5,
       "wins": 3,
       "draws": 0,
-      "losses": 1,
-      "gf": 22,
-      "ga": 5,
-      "gd": 17,
+      "losses": 2,
+      "gf": 24,
+      "ga": 8,
+      "gd": 16,
       "points": 9
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "68e41d4a1db3a1ff6a0c0fa9",
       "name": "מכבי עירוני ק. אתא 2",
       "games": 5,
@@ -3970,7 +3983,7 @@
       "points": 9
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "68d612211b7b720e58adef2e",
       "name": "מ.כ. גליל גולן דרום צו פיוס",
       "games": 6,
@@ -3980,19 +3993,6 @@
       "gf": 20,
       "ga": 14,
       "gd": 6,
-      "points": 7
-    },
-    {
-      "rank": 9,
-      "id": "68d612211b7b720e58adeede",
-      "name": "ביתר חיפה",
-      "games": 6,
-      "wins": 2,
-      "draws": 1,
-      "losses": 3,
-      "gf": 18,
-      "ga": 18,
-      "gd": 0,
       "points": 7
     },
     {

@@ -1,10 +1,10 @@
 {
   "rankChange": {
-    "from": 9,
-    "to": 4,
+    "from": 4,
+    "to": 5,
     "points": 10,
     "round": 8,
-    "at": "2026-12-26T08:34:39.038Z"
+    "at": "2026-12-26T18:54:16.421Z"
   },
   "me": {
     "id": "68d612211b7b720e58adef2e",
@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' מפרץ 1",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-26T08:34:39.038Z",
+  "fetchedAt": "2026-12-26T18:54:16.421Z",
   "teams": [
     {
       "id": "68e7921aa180068a8c338a5d",
@@ -911,18 +911,18 @@
       "id": "6acc33789878872a963a16bb",
       "date": "2026-12-26T13:20:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef95",
         "pid": 7191,
         "name": "מ.ס. חיפה רובי שפירא 2",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68d612211b7b720e58adeeb3",
         "pid": 4231,
         "name": "מ.כ. נוה יוסף 2",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -3919,6 +3919,19 @@
     },
     {
       "rank": 4,
+      "id": "68d612211b7b720e58adeeb3",
+      "name": "מ.כ. נוה יוסף 2",
+      "games": 6,
+      "wins": 3,
+      "draws": 2,
+      "losses": 1,
+      "gf": 18,
+      "ga": 7,
+      "gd": 11,
+      "points": 11
+    },
+    {
+      "rank": 5,
       "id": "68d612211b7b720e58adef2e",
       "name": "מ.כ. גליל גולן דרום צו פיוס",
       "games": 7,
@@ -3928,19 +3941,6 @@
       "gf": 38,
       "ga": 14,
       "gd": 24,
-      "points": 10
-    },
-    {
-      "rank": 5,
-      "id": "68d612211b7b720e58adeeb3",
-      "name": "מ.כ. נוה יוסף 2",
-      "games": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "gf": 17,
-      "ga": 6,
-      "gd": 11,
       "points": 10
     },
     {
@@ -4036,6 +4036,19 @@
     },
     {
       "rank": 13,
+      "id": "68d612211b7b720e58adef95",
+      "name": "מ.ס. חיפה רובי שפירא 2",
+      "games": 7,
+      "wins": 0,
+      "draws": 3,
+      "losses": 4,
+      "gf": 13,
+      "ga": 24,
+      "gd": -11,
+      "points": 3
+    },
+    {
+      "rank": 14,
       "id": "6ab9c8e2068ef07a1cafbc2a",
       "name": "מכבי ס.מעלות תרשיחא 2 צו פיוס",
       "games": 5,
@@ -4046,19 +4059,6 @@
       "ga": 38,
       "gd": -32,
       "points": 3
-    },
-    {
-      "rank": 14,
-      "id": "68d612211b7b720e58adef95",
-      "name": "מ.ס. חיפה רובי שפירא 2",
-      "games": 6,
-      "wins": 0,
-      "draws": 2,
-      "losses": 4,
-      "gf": 12,
-      "ga": 23,
-      "gd": -11,
-      "points": 2
     },
     {
       "rank": 15,
